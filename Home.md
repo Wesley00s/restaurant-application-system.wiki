@@ -56,6 +56,10 @@
   - `itemId` (Reference to the requested Item)
   - `tableId` (Reference to the Table of the request)
 
+## Diagram
+
+<img src="https://github.com/Wesley00s/images/blob/main/der%20(1).png" alt="der" border="0">
+
 ## Business Model
 
 1. **Client requests Item:**
